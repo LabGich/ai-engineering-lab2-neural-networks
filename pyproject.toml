@@ -1,0 +1,22 @@
+[project]
+name = "ai-engineering-lab2-neural-networks"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "LabGich", email = "labradorgichohi@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "joblib>=1.6.0",
+    "numpy>=2.5.5",
+    "scikit-learn>=1.10.0",
+    "torch>=2.16.0",
+]
+
+[project.scripts]
+ai-engineering-lab2-neural-networks = "ai_engineering_lab2_neural_networks:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
